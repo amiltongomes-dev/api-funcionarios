@@ -9,6 +9,6 @@ app.use(express.json())
 app.use(routesFuncionario)
 app.use(routesProduto)
 
-sequelize.sync()
+
 
 module.exports = app

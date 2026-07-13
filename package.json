@@ -6,7 +6,8 @@
   "scripts": {
     "start": "nodemon src/server.js",
     "test": "jest",
-    "build": "echo \"Build realizada com sucesso\""
+    "build": "echo \"Build realizada com sucesso\"",
+    "migrate": "sequelize-cli db:migrate"
   },
   "keywords": [],
   "author": "",

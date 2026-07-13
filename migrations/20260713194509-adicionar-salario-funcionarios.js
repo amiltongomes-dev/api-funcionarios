@@ -1,0 +1,22 @@
+'use strict';
+
+const { toDefaultValue } = require('sequelize/lib/utils');
+
+/** @type {import('sequelize-cli').Migration} */
+module.exports = {
+  async up (queryInterface, Sequelize) {
+    
+    await queryInterface.addColumn("Funcionarios","salario",{
+      type:Sequelize.DECIMAL(10,2),
+      allowNull:false,
+      toDefaultValue:0.00
+    })
+
+  },
+
+  async down (queryInterface, Sequelize) {
+    
+    await queryInterface.removeColumn("Funcionarios", "salario")
+
+  }
+};

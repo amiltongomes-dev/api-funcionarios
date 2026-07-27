@@ -11,9 +11,13 @@ exports.cadastrar = async(req,res) => {
         await axios.post(`${process.env.API_BENEFICIOS}/beneficio`,{
             funcionarioId: funcionario.id,
             salario: funcionario.salario,
-            cargo: funcionario.cargo
+            cargo: funcionario.cargo 
         })
 
+        await axios.post(`${process.env.API_FOLHA}/folha`,{
+            funcionarioId: funcionario.id,
+            salario: funcionario.salario
+        })
 
         //s
 
